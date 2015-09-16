@@ -1,4 +1,4 @@
-=== Documentation for ke_search ===
+# Documentation for ke_search
 
 You can find the documentation at 
 https://www.typo3-macher.de/en/facettierte-suche-ke-search/
