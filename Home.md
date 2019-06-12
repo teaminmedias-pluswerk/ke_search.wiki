@@ -1,7 +1,4 @@
 # Documentation for ke_search
 
 You can find the documentation at 
-https://www.typo3-macher.de/en/facettierte-suche-ke-search/
-
-or in german
-https://www.typo3-macher.de/facettierte-suche-ke-search/
+https://docs.typo3.org/typo3cms/extensions/ke_search/stable/
